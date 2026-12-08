@@ -15,17 +15,20 @@
 
 ```
 ST5039CMD/
-│── LectureOne/
+│── Lecture1/
 │ │── Lab1/         → Introduction to OS
 │
-│── LectureTwo/
+│── Lecture2/
 │ │── Lab1/         → Investigating Process Lifecycle
 │ │── Lab2/         → Standard Library and POXIS Extensions
 │
-│── LectureThree/
+│── Lecture3/
 │ │── Lab1/         → Understanding System Internals
 │ │── Lab2/         → Observing Process Memory Layout
 │ │── Lab3/         → Mapping Process Runtime Topography
+│
+│── Lecture7/
+│ │── Lab1/         → Function and Processes Execution
 │
 └── README.md       → Course overview
 ```
