@@ -20,8 +20,11 @@ gcc samplefunc.c -o q2
 gcc samplesyntax.c -o q3
 ./q3
 
-gcc samplerel.c -o q4
+gcc sampleproc.c -o q4
 ./q4
+
+gcc samplere.c -o q5
+./q5
 ```
 
 ---
@@ -32,7 +35,8 @@ gcc samplerel.c -o q4
 Lab1/
 │── samplefork.c       │── ./q1
 │── samplefunc.c       │── ./q2
-│── samplerel.c        │── ./q4
+│── sampleproc.c       │── ./q4
+│── samplerel.c        │── ./q5
 │── samplesyntax.c     │── ./q3
 └── README.md
 ```

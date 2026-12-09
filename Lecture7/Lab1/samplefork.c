@@ -4,8 +4,9 @@
 
 int main(){
   printf("before fork | pid: %d\n", getpid());
-  fork();
+  fork(); // creating clone process
 
+  // prints twice because two independent processes run this
   printf("after fork | pid: %d\n", getpid());
   return 0;
 }
