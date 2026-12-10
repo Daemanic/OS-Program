@@ -14,4 +14,5 @@ Building knowledge on library function syntax, analogy, flow, execution and type
 
 | Lab | Focus |
 |---|---|
-| [Lab1](./Lab1) | Examples on functions and process execution. |
+| [Lab1](./Lab1) | Classification of C Functions by Arguments and Return Values. |
+| [Lab1](./Lab2) | |
