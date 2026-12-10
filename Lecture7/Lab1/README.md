@@ -3,9 +3,7 @@
 
 ## [~] Objective
 
----
-
-## [?] Task Breakdown
+Understanding these four function signatures is foundational for modular C programming. This classification helps to understand function signatures, control flow, and data passing mechanisms. Correct design functions for specific tasks, avoid common errors like unused return values or missing parameters can be done by isolating argument passing and return mechanisms.
 
 ---
 
