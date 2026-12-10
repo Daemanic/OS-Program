@@ -15,10 +15,10 @@ gcc typeone.c -o type1
 gcc typetwo.c -o type2
 ./type2
 
-gcc typethree -o type3
+gcc typethree.c -o type3
 ./type3
 
-gcc typefour -o type4
+gcc typefour.c -o type4
 ./type4
 ```
 
