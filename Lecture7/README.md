@@ -15,4 +15,4 @@ Building knowledge on library function syntax, analogy, flow, execution and type
 | Lab | Focus |
 |---|---|
 | [Lab1](./Lab1) | Classification of C Functions by Arguments and Return Values. |
-| [Lab1](./Lab2) | |
+| [Lab1](./Lab2) |Core lifecycle stages of a Process. |
