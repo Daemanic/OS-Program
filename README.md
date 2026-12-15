@@ -30,6 +30,9 @@ ST5039CMD/
 │── Lecture7/
 │ │── Lab1/         → Function and Processes Execution
 │
+│── Lecture8/
+│ │── Lab1/         → Sample OS PCB Table (C Structures)
+│
 └── README.md       → Course overview
 ```
 
