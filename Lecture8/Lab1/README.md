@@ -59,9 +59,9 @@ As learned, the size of an array must be defined at creation. This is the proble
 The Linux kernel instead creates a `task_struct` dynamically for each new process and removes it when the process ends. The `task_struct` are connected using a linked list, so adding or removing a process only needs pointer changes.
 
 The output demonstrates a fully populated Process Table.
-- `PID 101` is the running state ('X') with a Program Counter at `0x400`
-- `PID 102` is in the ready state ('R') waiting for the CPU.
-- `PID 103` is in the waiting state ('W') for I/O.
+- `PID 101` is the running state (`X`) with a Program Counter at `0x400`
+- `PID 102` is in the ready state (`R`) waiting for the CPU.
+- `PID 103` is in the waiting state (`W`) for I/O.
 
 ```
 ~ OS_Kernel_Process_Table ~
