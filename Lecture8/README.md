@@ -1,12 +1,7 @@
 # Lecture Eight [Educational]
 > OS Process Control Block (PCB) Table
 
-
-
----
-
-## [~] Learning Objectives
-
+The OS manages process by allocating a data structure called the Process-Control-Block (PCB), which contains all the information the OS needs to manage and context switch the process, including the PID, execution state, PC, and CPU register snapshots.
 
 ---
 
