@@ -27,7 +27,6 @@ But the CPU reads memory in fixed blocks of 4 or 8 bytes, so the compiler does d
 
 So the real size is `29 + 3 = 32 bytes`. This can be checked with `sizeof(struct PCB)` function.
 
----
 
 **2) Context Switching Mechanics:**
 
@@ -43,7 +42,6 @@ When the OS switches from `PID 101` to `PID 102`:
 4. 102's `state` changes from `R` to `X`.
 The CPU then continues running `PID 102` from `0x5000`.
 
----
 
 **3) Process State Transition:**
 
@@ -51,7 +49,6 @@ When `PID 101` asks for I/O like reading a file, the disk is very slow compared 
 The scheduler can only pick a process that is Ready (`R`). `PID 103` is `W`, so it cannot run. So the scheduler will choose `PID 102`, and its state becomes `X`.
 When the I/O finishes, 101 goes from `W` back to `R`, not directly to `X`.
 
----
 
 **4) Process Table Architecture:**
 
