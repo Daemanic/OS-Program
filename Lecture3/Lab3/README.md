@@ -7,7 +7,7 @@ Evaluate the physical address boundaries, separating static allocations (`.bss`)
 
 ---
 
-## [?] Laboratory Procedures
+### [?] Laboratory Procedures
 
 **Building Executable:**
 ```bash
@@ -89,6 +89,41 @@ $4 = (int *) 0xaaaaaaac1010
 ```
 
 > Note: perform workspace demobilization (`continue` & `quit`), after reviewing the output of the examine command.
+
+---
+
+### [?] Deliverables
+
+**1) Address Table:**
+| Region | Start | Stop |
+|---|---|---|
+| `.bss` | TODO (from `info files`) | TODO |
+| [heap] | `0x0000aaaaaaac1000` | `0x0000aaaaaac00000` |
+| [stack] | TODO (from `info proc mappings`) | TODO |
+The variable addresses are `bss_global_var` = `0xaaaaaaac0054`, `heap_ptr` = `0xaaaaaaac1010` (inside [heap]) and `stack_local_var` = `0xffffffffd4fc`. The order from low to high is: text, data, bss, heap, then the stack far above.
+
+**2) Explaining `x/1wd`:**
+| Part | Meaning |
+|---|---|
+| `x` | examine memory |
+| `1` | repeat count: show 1 unit |
+| `w` | unit size: a word (4 bytes) |
+| `d` | display format: signed decimal |
+
+So `x/1wd heap_ptr` reads 1 word (4 bytes) at the address in `heap_ptr` and shows it as a decimal number. That is why it printed `99`.
+
+---
+
+### [?] Post-Lab Reasoning
+
+**1) Proof that the stack and heap move toward each other:**
+a. Heap: `heap_ptr` = `0xaaaaaaac1010`, which is a low address.
+b. Stack: `stack_local_var` = `0xffffffffd4fc`, which is a high address.
+c. Gap: `0xffffffffd4fc minus(-) 0xaaaaaaac1010` = `0x55555553c4ec`.
+The heap grows upward (addresses increases by `h`) and the stack grows downward (addresses decreases by `s`), so: new gap = `0x55555553c4ec minus(-) h minus(-) s`. The gap gets smaller whenever either one grows, so they move towards each other.
+
+**2) Running the program in two terminals at the same time:**
+The addresses may look the same or different. Inside GDB, ASLR is turned off, so the same addresses repeat. When running normally, ASLR randomizes the stack and heap, so they usually differ per run. Either way the two programs do not clash, because each gets its own virtual address space and its own page table. The OS maps the same virtual address in process A and process B to different physical RAM frames. So, `0xaaaaaaac1010` in one terminal is not the same memory as `0xaaaaaaac1010` in the other, which is the isolation between processes.
 
 ---
 
