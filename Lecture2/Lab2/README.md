@@ -4,16 +4,36 @@
 ## [~] Objective
 
 **1) Fundamental difference between C header file and shared library:**
+Header file (.h) only contains declarations; function prototypes, macros, typedefs and struct definitions. It tells the compiler that a function like `printf()` exists and how to call it, but it has no machine code. It lives in `/usr/include/` and is used to compile time, when then preprocessor copies it into the source code.
+A shared library (.so) contains the actual compiled machine code of the functions. It lives in `/lib/x86_64-linux-gnu/` (e.g: `libc.so.6`) and is loaded into memory at runtime by the dynamic linker.
+
+| | Header File | Shared Library |
+|---|---|---|
+| Contains | declarations, prototypes, macros | compiled machine code |
+| Location | `/usr/include` | `/lib/x86_64-linux-gnu/` |
+| Used at | compile time | runtime |
 
 
 **2) Static and Dynamic linking:**
+Linking means connecting names like `printf()` to the real code and addresses of those functions.
+
+Static linking: at compile time the linker (`ld`) copies the needed machine code from the `.a` archive files directly into the executable.
+a. The binary is self-contained and does not need any `.so` file to run.
+b. To update a library, every program has to be recompiled.
+
+Dynamic linking: the executable only stores references to shared libraries. The dynamic linker (`/lib64/ld-linux-x86-64.so.2`) loads the `.so` files when the program runs.
+a. If a required `.so` is missing, the program will not start.
+b. This is the default on Linux.
 
 
-**3) ELF Header and its commands:**
-
-
-**4) Bookmark and its examples:**
-
+**3) ELF Header:**
+Executable and Linkable Format is the binary format of executables on Linux. The ELF header is the first part of the file and holds the global information about it:
+a. Magic: `7c 45 4c 46 (.ELF)`, which shows it is a valid ELF file.
+b. Class; ELF64 means 64-bit
+c. Data: endianness (little endian)
+d. Type: EXEC (static) or DYN (dynamically linked)
+e. Machine: the CPU it is built for (`x86-64`). An ARM binary will not run on `x86-64`.
+f. Entry point address: where execution starts
 
 ---
 
