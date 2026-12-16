@@ -11,7 +11,7 @@ Bridge the gap between high-level C code and low-level OS process management usi
 
 ---
 
-## [?] Task Breakdown
+### [?] Task Breakdown
 
 | Task | File | What it demonstrates |
 |---|---|---|
@@ -23,7 +23,7 @@ Bridge the gap between high-level C code and low-level OS process management usi
 
 ---
 
-## [?] Reproducing Steps
+### [?] Reproducing Steps
 
 **Compilation:**
 ```bash
