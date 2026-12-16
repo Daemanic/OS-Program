@@ -37,7 +37,7 @@ f. Entry point address: where execution starts
 
 ---
 
-## [?] Two Part C Standard Library
+### [?] Two Part C Standard Library
 | Contains | Location |
 |---|---|
 | Declarations, prototypes, macros | `/usr/included/` |
@@ -46,7 +46,7 @@ f. Entry point address: where execution starts
 
 ---
 
-## [?] Standard Library Files
+### [?] Standard Library Files
 **Physical Location:**
 ```bash
 ls /usr/include/
@@ -69,25 +69,25 @@ ls -lh infodynamic
 
 ---
 
-## [?] Three Views of an Executable
-**ELF Header**
+### [?] Three Views of an Executable
+**ELF Header:**
 ```bash
 readelf -h infodynamic
 ```
 
-**Program Headers**
+**Program Headers:**
 ```bash
 readelf -l infodynamic
 ```
 
-**Dynamic Section**
+**Dynamic Section:**
 ```bash
 readelf -d infodynamic
 ```
 
 ---
 
-## [?] Command Reference
+### [?] Command Reference
 | Term | Look For | What It Tells |
 |---|---|---|
 | `readelf -h <file>` | Type, Machine | 'is this valid executable, that maches CPU architecture?' |
